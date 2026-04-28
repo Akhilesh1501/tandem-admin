@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+.sidebar-nav a.active {
+  text-decoration: none;
+  font-weight: bold;
+  color: #F4EEE0;
+  background-color: #6D5D6E;
+}
+
+button {
+  font-weight: 500;
+}
